@@ -126,8 +126,8 @@ variable "upwind_region" {
   default     = "us"
 
   validation {
-    condition     = contains(["us", "eu", "ap", "me", "au"], var.upwind_region) || can(regex("^pdc[0-9]{2}$", var.upwind_region))
-    error_message = "upwind_region must be one of 'us', 'eu', 'ap', 'me', 'au', or 'pdcXX' (where XX is two digits, e.g. 'pdc02')."
+    condition     = contains(["us", "eu", "ap", "me", "au", "ca"], var.upwind_region) || can(regex("^pdc[0-9]{2}$", var.upwind_region))
+    error_message = "upwind_region must be one of 'us', 'eu', 'ap', 'ca', 'me', 'au', or 'pdcXX' (where XX is two digits, e.g. 'pdc02')."
   }
 }
 
